@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffeaf4; /* rosa claro */
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 192, 203, 0.2); /* sombra rosa */
+    border: 2px solid #f8bbd0; /* borda rosa */
+}
+
+h1, h3 {
+    text-align: center;
+    color: #d81b60; /* rosa escuro */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #f8bbd0; /* borda rosa */
+}
+
+input:focus {
+    outline: 2px solid #f06292; /* rosa médio */
+}
+
+button {
+    background-color: #ec407a; /* rosa vibrante */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #d81b60; /* rosa escuro */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff0f6; /* fundo rosa muito claro */
+}
+
+th, td {
+    border: 1px solid #f8bbd0; /* borda rosa */
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f06292; /* rosa médio */
+    color: white;
+}
